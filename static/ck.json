@@ -1,0 +1,15 @@
+{
+	"slug": "cake",
+	"name": "CAKE",
+	"version": "1.0.0",
+	"blurb": "An absurdist comedy in two acts about motherhood, disability and love, set at a 60th birthday party that turns into a murder and a game of Monopoly.",
+	"repo": "wolfwdavid/ck-cake",
+	"live": "https://wolfwdavid.github.io/ck-cake/",
+	"data": {
+		"kind": "collection",
+		"notes": 9,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
